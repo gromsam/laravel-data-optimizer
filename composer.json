@@ -1,0 +1,22 @@
+{
+    "name": "yourname/laravel-data-optimizer",
+    "description": "Laravel package to create monthly and weekly partitions for huge tables",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "LaravelDataOptimizer\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "LaravelDataOptimizer\\LaravelDataOptimizerServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": "^8.1",
+        "illuminate/support": "^10.0",
+        "illuminate/database": "^10.0"
+    }
+}
